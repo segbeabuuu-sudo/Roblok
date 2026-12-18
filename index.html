@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROBLOK</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#111522;color:white;
+ font-family:Arial,sans-serif;min-height:100vh;
+ display:flex;align-items:center;justify-content:center;
+ padding:20px;
+}
+.card{
+ width:100%;max-width:420px;padding:35px;
+ background:#202536;border:1px solid #41495e;
+ border-radius:18px;text-align:center;
+}
+h1{font-size:42px;margin:5px}
+p{color:#adb5c8}
+input,button{
+ width:100%;padding:15px;margin-top:14px;
+ border-radius:9px;font-size:16px;
+}
+input{background:#171c29;border:1px solid #505a70;color:white}
+button{background:white;color:#111;border:0;font-weight:bold;cursor:pointer}
+small{display:block;color:#aab1c1;margin-top:20px;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>◇ ROBLOK</h1>
+<p>Добро пожаловать!</p>
+<h2>Демонстрационный вход</h2>
+<input placeholder="Имя пользователя">
+<input placeholder="Пароль (пример)" type="password">
+<button onclick="alert('Это демонстрация. Вход не выполняется.')">Войти</button>
+<small>ROBLOK — неофициальный демонстрационный проект.
+Не вводите настоящие пароли от Roblox.</small>
+</div>
+</body>
+</html>
